@@ -8,6 +8,9 @@
 TARGET_HAS_UDFPS := true
 $(call inherit-product, device/xiaomi/sm8550-common/common.mk)
 
+# Inherit MiuiCamera
+$(call inherit-product-if-exists, device/xiaomi/nuwa-miuicamera/device.mk)
+
 # Inherit Basic Call Recorder
 $(call inherit-product, vendor/bcr/bcr.mk)
 
